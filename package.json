@@ -1,0 +1,19 @@
+{
+  "name": "adamas-auto-feedback",
+  "version": "1.0.0",
+  "description": "Auto feedback submitter CLI for Adamas students",
+  "main": "auto_feedback.js",
+  "bin": {
+    "adamas-feedback": "./auto_feedback.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "playwright": "^1.59.1"
+  }
+}
